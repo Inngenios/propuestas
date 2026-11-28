@@ -786,6 +786,34 @@ table td{padding-top:13px;padding-bottom:13px}
 .gcx-it div{border:1.5px solid var(--ink);background:#fff;padding:14px 16px}
 .gcx-it b{display:block;font-size:15px;color:#0A9A3C;margin-bottom:4px}
 .gcx-it span{font-size:13.5px;line-height:1.55}
+.rm{margin-top:34px}
+.rm-strip{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:0;border:1.5px solid var(--ink);background:#fff;margin:14px 0 18px}
+.rm-strip .mh{grid-row:1;grid-column:span 4;padding:10px 12px;font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-right:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+.rm-strip .mh:nth-child(6){border-right:0}
+.rm-strip .mh small{display:block;font-weight:500;color:var(--muted);text-transform:none;letter-spacing:0;font-size:12.5px}
+.rm-strip .bar{grid-row:2;margin:12px 0;padding:9px 12px;font-size:13px;font-weight:700;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rm-strip .b1{grid-column:1/16;background:var(--orange);margin-left:12px}
+.rm-strip .b2{grid-column:16/19;background:#050505;text-align:center;padding-left:4px;padding-right:4px}
+.rm-strip .b3{grid-column:19/25;background:var(--purple);margin-right:12px}
+.rm-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.rm-c{border:1.5px solid var(--ink);background:#fff;padding:18px 18px 16px;display:flex;flex-direction:column;min-width:0;border-top:6px solid var(--orange)}
+.rm-c.p{border-top-color:var(--purple)}
+.rm-c .mk{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--orange)}
+.rm-c.p .mk{color:var(--purple)}
+.rm-c h4{margin:4px 0 8px;font-size:17px;line-height:1.25}
+.rm-c ul{margin:0 0 12px;padding-left:17px;color:var(--muted);font-size:14px;line-height:1.45}
+.rm-c ul li{margin-bottom:3px}
+.rm-c .hito{margin-top:auto;padding-top:10px;border-top:1px dashed #bbb;font-size:13px;font-weight:600}
+.rm-c .hito b{color:var(--orange)}.rm-c.p .hito b{color:var(--purple)}
+.rm-mis{grid-column:1/-1;display:grid;grid-template-columns:230px 1fr;gap:22px;align-items:center;background:#050505;color:#fff;padding:22px 26px;border:1.5px solid #050505}
+.rm-mis .mk{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7FC8FF}
+.rm-mis h4{margin:4px 0 0;font-size:22px;line-height:1.2;color:#fff}
+.rm-mis p{margin:0;color:#d8d8d8;font-size:14.5px}
+.rm-post{grid-column:span 2}
+.rm-ph{grid-column:1/-1;display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-top:6px}
+.rm-ph:after{content:"";flex:1;height:1.5px;background:currentColor;opacity:.35}
+@media(max-width:1000px){.rm-g{grid-template-columns:repeat(2,minmax(0,1fr))}.rm-post{grid-column:span 1}}
+@media(max-width:700px){.rm-strip{display:none}.rm-g{grid-template-columns:minmax(0,1fr)}.rm-mis{grid-template-columns:minmax(0,1fr);gap:8px;padding:20px}}
 .gcxs{margin-top:18px;display:grid;grid-template-columns:44px 1fr;gap:16px;border:1.5px solid var(--ink);border-left:8px solid #0A9A3C;padding:20px 24px;background:#fff}
 .gcxs i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#0A9A3C;color:#fff;font-style:normal;font-weight:800}
 .gcxs h4{margin:4px 0 6px;font-size:18px}
@@ -1126,6 +1154,24 @@ td .dj{margin:0 4px 4px 0}
 <button class="moment" type="button" data-m="cocrear" aria-pressed="false"><div class="code">FASE 3</div><div class="per">30 oct. al 7 nov.</div><div class="t">Vivir la misión</div><div class="d">Una semana de inmersión en Barcelona, con cierre diario para convertir lo visto en decisiones.</div><div class="bar"></div></button>
 <button class="moment" type="button" data-m="consolidar" aria-pressed="false"><div class="code">FASE 4</div><div class="per">Noviembre a diciembre</div><div class="t">Implementar</div><div class="d">Plan de acción por empresa, seguimiento de contactos y alianzas, medición de indicadores e informes.</div><div class="bar"></div></button>
 </div><div class="flow" id="flow" hidden></div>
+<div class="rm" id="roadmap">
+<div class="subhead" style="margin-top:0"><h3>Roadmap de la misión, mes a mes</h3><span class="note">De la convocatoria a los resultados · fechas tentativas 2027</span></div>
+<div class="rm-strip" aria-hidden="true">
+<div class="mh">Mes 1<small>Julio</small></div><div class="mh">Mes 2<small>Agosto</small></div><div class="mh">Mes 3<small>Septiembre</small></div><div class="mh">Mes 4<small>Octubre</small></div><div class="mh">Mes 5<small>Noviembre</small></div><div class="mh">Mes 6<small>Diciembre</small></div>
+<div class="bar b1">Antes · premisión: diagnosticar y preparar</div><div class="bar b2">Misión</div><div class="bar b3">Después · posmisión: implementar</div>
+</div>
+<div class="rm-g">
+<div class="rm-ph c-orange">Antes · Premisión</div>
+<div class="rm-c"><div class="mk">Mes 1 · Julio</div><h4>Arranque y convocatoria</h4><ul><li>Lanzamiento del programa con Comfenalco.</li><li>Convocatoria y selección de las 20 empresas.</li><li>Encuentro de bienvenida y activación de la ruta digital.</li></ul><div class="hito"><b>Hito:</b> 20 empresas seleccionadas</div></div>
+<div class="rm-c"><div class="mk">Mes 2 · Agosto</div><h4>Diagnóstico y reto</h4><ul><li>Diagnóstico estratégico por empresa en Inngenios·Lab.</li><li>Definición del reto de innovación y del objetivo comercial.</li><li>Hoja de ruta individual.</li></ul><div class="hito"><b>Hito:</b> hoja de ruta por empresa</div></div>
+<div class="rm-c"><div class="mk">Mes 3 · Septiembre</div><h4>Preparación</h4><ul><li>Sesiones grupales de innovación aplicada y ciudades inteligentes.</li><li>Asesoría individual: oferta de valor y discurso comercial.</li><li>Empresas ancla comparten su experiencia.</li></ul><div class="hito"><b>Hito:</b> oferta y pitch listos</div></div>
+<div class="rm-c"><div class="mk">Mes 4 · Octubre</div><h4>Alistamiento del viaje</h4><ul><li>Agenda de citas y visitas por empresa.</li><li>Logística, documentos y sesión previa al viaje.</li><li>Entrega del kit de misión.</li></ul><div class="hito"><b>Hito:</b> agenda confirmada y viaje</div></div>
+<div class="rm-mis"><div><div class="mk">30 de octubre al 7 de noviembre</div><h4>La misión en Barcelona</h4></div><p>Una semana de inmersión: Smart City Expo World Congress, visitas a empresas y centros de innovación, entrenamientos con Manual Thinking y Protofy, relacionamiento y un cierre diario para convertir lo visto en decisiones.</p></div>
+<div class="rm-ph c-purple">Después · Posmisión</div>
+<div class="rm-c p rm-post"><div class="mk">Mes 5 · Noviembre</div><h4>Aterrizaje y plan de acción</h4><ul><li>Taller de regreso: de lo vivido a decisiones para cada empresa.</li><li>Plan de acción con proyectos priorizados.</li><li>Seguimiento a contactos, citas y alianzas de la misión.</li></ul><div class="hito"><b>Hito:</b> plan de acción por empresa</div></div>
+<div class="rm-c p rm-post"><div class="mk">Mes 6 · Diciembre</div><h4>Implementación y resultados</h4><ul><li>Acompañamiento a la puesta en marcha de los proyectos.</li><li>Diagnóstico de salida y medición de indicadores.</li><li>Socialización de resultados e informe final.</li></ul><div class="hito"><b>Hito:</b> informe general de resultados</div></div>
+</div>
+</div>
 <div class="ilab">
 <div class="ilab-top">
 <div>
