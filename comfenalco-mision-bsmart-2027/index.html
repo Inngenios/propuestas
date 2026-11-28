@@ -782,6 +782,15 @@ table td{padding-top:13px;padding-bottom:13px}
 .an3 img{width:100%;height:100%;object-fit:cover;display:block}
 .an3 figcaption{position:absolute;left:0;bottom:0;background:var(--orange);color:#fff;font-size:12px;font-weight:600;padding:5px 10px}
 .gco:has(.an3){align-items:start}
+.gcx-kit{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px;align-items:center;margin-top:16px;border:1.5px solid var(--ink);background:linear-gradient(135deg,#f4f0ff,#fff 60%);padding:20px 24px}
+.gcx-kit figure{margin:0}.gcx-kit img{width:100%;height:auto;display:block}
+.gcx-kit b{display:block;font-size:17px;color:#0A9A3C;margin-bottom:6px}
+.gcx-kit p{margin:0 0 10px;font-size:14.5px}
+.gcx-kit ul{margin:0 0 10px;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;font-size:14px}
+.gcx-kit li:before{content:"";display:inline-block;width:8px;height:8px;background:#7A2BE2;margin-right:8px}
+.gcx-kit small{color:var(--muted);font-size:12.5px}
+.gcx-it.one{grid-template-columns:1fr}
+@media (max-width:700px){.gcx-kit{grid-template-columns:minmax(0,1fr);padding:18px}.gcx-kit figure{max-width:280px;margin:0 auto}.gcx-kit ul{grid-template-columns:1fr}}
 .gcx-it{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
 .gcx-it div{border:1.5px solid var(--ink);background:#fff;padding:14px 16px}
 .gcx-it b{display:block;font-size:15px;color:#0A9A3C;margin-bottom:4px}
@@ -1356,8 +1365,9 @@ td .dj{margin:0 4px 4px 0}
 <div class="eyebrow" style="color:#0A9A3C">Diseño de experiencias memorables · GCX</div>
 <h4>Más que una misión académica y comercial: una experiencia inmersiva en uno de los ecosistemas de innovación más importantes de Europa y el mundo</h4>
 <p>Además de nuestra metodología de acompañamiento, diseñamos la misión como una <b>ruta que se siente wow</b>, cuidando cada detalle y cada momento: la convocatoria, la preparación, la llegada a Barcelona, cada visita, las cenas de relacionamiento, el cierre y el regreso. Lo hacemos con <b>Genial Customer Experience (GCX)</b>, nuestra metodología de diseño de experiencias memorables y momentos wow.</p>
-<div class="gcx-it">
-<div><b>Kit de misión</b><span>Una bolsa brandeada con la marca de la misión y de Comfenalco, libreta, termo, camiseta, guía de la misión y certificado.</span></div>
+<div class="gcx-kit"><figure><img src="kit-mision.webp" alt="Kit de la Misión B·SMART: bolsa, libreta, termo, credencial con cordón y bolígrafo con las marcas de la misión, Comfenalco e Inngenios"></figure>
+<div><b>Kit de misión</b><p>Cada empresario recibe un kit con la marca de la misión, de Comfenalco y de Inngenios: el primer momento wow del viaje y la identidad que acompaña al grupo en Barcelona.</p><ul><li>Bolsa brandeada</li><li>Libreta de la misión</li><li>Termo</li><li>Credencial con cordón</li><li>Bolígrafo</li><li>Camiseta de la misión</li><li>Guía de la misión y certificado</li></ul><small>Imagen de referencia; el diseño final se ajusta con Comfenalco.</small></div></div>
+<div class="gcx-it one">
 <div><b>Ruta digital de la misión</b><span>Podemos digitalizar toda la ruta en una plataforma con un dashboard donde se ve el avance de cada empresa, y donde los empresarios encuentran toda la información de la misión: agenda, materiales, contactos y su plan de acción. Lo hacemos con nuestra plataforma Inngenios·Lab.</span></div>
 </div>
 </div>
