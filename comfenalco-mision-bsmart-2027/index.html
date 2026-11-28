@@ -670,7 +670,7 @@ a.ecot{transition:transform .15s} a.ecot:hover{transform:translateY(-3px)}
 .vs-ph.bsc span{font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-top:8px;color:#b9c6ff}
 .vs-tag{position:absolute;left:0;top:0;background:var(--ink);color:#fff;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px}
 .vs-b{padding:22px;flex:1}
-.vs-logo{height:34px;width:auto;display:block;margin-bottom:12px}
+.vs-logo{height:auto;max-height:34px;width:auto;max-width:100%;display:block;margin-bottom:12px}
 .vs-b h4{font-size:19px;margin:0 0 8px;line-height:1.25}
 .vs-b p{font-size:14px;line-height:1.55;margin:0 0 12px;color:#333}
 .vs-f{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
@@ -786,7 +786,9 @@ table td{padding-top:13px;padding-bottom:13px}
 .gcx-kit figure{margin:0}.gcx-kit img{width:100%;height:auto;display:block}
 .gcx-kit b{display:block;font-size:17px;color:#0A9A3C;margin-bottom:6px}
 .gcx-kit p{margin:0 0 10px;font-size:14.5px}
-.gcx-kit ul{margin:0 0 10px;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;font-size:14px}
+.gcx-kit>div{min-width:0}
+.gcx-kit ul{margin:0 0 10px;padding:0;list-style:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 18px;font-size:14px}
+@media (max-width:900px){.gcx-kit{grid-template-columns:minmax(0,220px) minmax(0,1fr)}.gcx-kit ul{grid-template-columns:minmax(0,1fr)}}
 .gcx-kit li:before{content:"";display:inline-block;width:8px;height:8px;background:#7A2BE2;margin-right:8px}
 .gcx-kit small{color:var(--muted);font-size:12.5px}
 .gcx-it.one{grid-template-columns:1fr}
@@ -1243,7 +1245,7 @@ td .dj{margin:0 4px 4px 0}
 <div class="tw"><table class="al-t">
 <tr><th>Apuesta productiva</th><th>Áreas de Smart City Expo y de la ciudad</th><th>Qué se ve en Barcelona</th></tr>
 <tr><td><b>Industria marítima y naval</b></td><td><div class="al-chips"><span class="al-chip" style="background:#62D3D3;color:#111">Blue Economy</span></div></td><td>Puertos inteligentes en el congreso Smart Ports: Piers of the Future, astilleros y economía del océano.</td></tr><tr><td><b>Logística territorial</b></td><td><div class="al-chips"><span class="al-chip" style="background:#F6D54A;color:#111">Mobility</span><span class="al-chip" style="background:#62D3D3;color:#111">Blue Economy</span></div></td><td>Logística urbana, transporte de carga, última milla y puertos conectados con la ciudad.</td></tr><tr><td><b>Turismo inclusivo y cultural</b></td><td><div class="al-chips"><span class="al-chip" style="background:#D9412D;color:#fff">Living & Inclusion</span><span class="al-chip" style="background:#F6D54A;color:#111">Mobility</span><span class="al-chip" style="background:#fff;color:#111">Turismo smart · recorrido</span></div></td><td>Cómo Barcelona gestiona el turismo con datos, movilidad del visitante y cuidado del espacio público.</td></tr><tr><td><b>Petroquímica y plásticos</b></td><td><div class="al-chips"><span class="al-chip" style="background:#2E7D4F;color:#fff">Energy & Environment</span><span class="al-chip" style="background:#3F9A5E;color:#fff">Tomorrow.Building</span></div></td><td>Transición energética, economía circular y nuevos materiales para la industria.</td></tr><tr><td><b>Agroindustria sostenible</b></td><td><div class="al-chips"><span class="al-chip" style="background:#2E7D4F;color:#fff">Energy & Environment</span><span class="al-chip" style="background:#253EE8;color:#fff">Deep Tech</span></div></td><td>Sostenibilidad, agua, trazabilidad y tecnología aplicada a la cadena productiva.</td></tr><tr><td><b>Servicios globales y economía digital</b></td><td><div class="al-chips"><span class="al-chip" style="background:#253EE8;color:#fff">Deep Tech</span><span class="al-chip" style="background:#111111;color:#fff">Cybersecurity</span></div></td><td>Inteligencia artificial, datos, ciberseguridad y empresas de base tecnológica.</td></tr><tr><td><b>Construcción y vivienda</b></td><td><div class="al-chips"><span class="al-chip" style="background:#DC7330;color:#fff">HOWS · Vivienda</span><span class="al-chip" style="background:#3F9A5E;color:#fff">Tomorrow.Building</span></div></td><td>Vivienda asequible, construcción industrializada, rehabilitación y eficiencia energética.</td></tr>
-</table></div></div>
+</table></div>
 <p class="tl-note">Apuestas productivas de Cartagena y Bolívar según la Cámara de Comercio de Cartagena (2025); se suma construcción y vivienda por su peso en el tejido empresarial de la ciudad. Las áreas corresponden a la edición 2026 del congreso.</p>
 <div class="subhead"><h3>Agenda tipo en Barcelona</h3><span class="note">Tentativa, sujeta a la confirmación de cada entidad</span></div>
 <div class="tw"><table>
