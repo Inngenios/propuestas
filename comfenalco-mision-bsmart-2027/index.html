@@ -819,6 +819,9 @@ table td{padding-top:13px;padding-bottom:13px}
 .rm-c h4{margin:4px 0 8px;font-size:17px;line-height:1.25}
 .rm-c ul{margin:0 0 12px;padding-left:17px;color:var(--muted);font-size:14px;line-height:1.45}
 .rm-c ul li{margin-bottom:3px}
+.rm-t{margin:0 0 12px;padding:10px 12px;background:#FFF4EC;border-left:3px solid var(--orange)}
+.rm-t span{display:block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--orange);margin-bottom:4px}
+.rm-c .rm-t ul{margin:0;padding-left:15px;color:var(--ink);font-size:13.5px;font-weight:600;line-height:1.4}
 .rm-c .hito{margin-top:auto;padding-top:10px;border-top:1px dashed #bbb;font-size:13px;font-weight:600}
 .rm-c .hito b{color:var(--orange)}.rm-c.p .hito b{color:var(--purple)}
 .rm-mis{grid-column:1/-1;display:grid;grid-template-columns:230px 1fr;gap:22px;align-items:center;background:#050505;color:#fff;padding:22px 26px;border:1.5px solid #050505}
@@ -1164,7 +1167,7 @@ td .dj{margin:0 4px 4px 0}
 <p class="lead">La misión funciona como un programa de consultoría y acompañamiento con el viaje en el centro. Son cuatro fases en seis meses, de julio a diciembre de 2027.</p><div class="subhead" style="margin-top:0"><h3>Fases de ejecución</h3><span class="note">Cuatro fases en seis meses</span></div>
 <div class="moments">
 <button class="moment" type="button" data-m="escuchar" aria-pressed="false"><div class="code">FASE 1</div><div class="per">Julio a agosto</div><div class="t">Diagnosticar</div><div class="d">Convocatoria con Comfenalco, selección, diagnóstico inicial por empresa y definición del reto de innovación y del objetivo comercial.</div><div class="bar"></div></button>
-<button class="moment" type="button" data-m="articular" aria-pressed="false"><div class="code">FASE 2</div><div class="per">Septiembre a octubre</div><div class="t">Preparar</div><div class="d">Sesiones grupales y asesoría individual para alistar la oferta exportable, el discurso comercial y la agenda de citas.</div><div class="bar"></div></button>
+<button class="moment" type="button" data-m="articular" aria-pressed="false"><div class="code">FASE 2</div><div class="per">Septiembre a octubre</div><div class="t">Preparar</div><div class="d">Sesiones grupales y asesorías individuales para desarrollar capacidades y alistar la propuesta de valor, el pitch comercial, la negociación y la agenda de citas.</div><div class="bar"></div></button>
 <button class="moment" type="button" data-m="cocrear" aria-pressed="false"><div class="code">FASE 3</div><div class="per">30 oct. al 7 nov.</div><div class="t">Vivir la misión</div><div class="d">Una semana de inmersión en Barcelona, con cierre diario para convertir lo visto en decisiones.</div><div class="bar"></div></button>
 <button class="moment" type="button" data-m="consolidar" aria-pressed="false"><div class="code">FASE 4</div><div class="per">Noviembre a diciembre</div><div class="t">Implementar</div><div class="d">Plan de acción por empresa, seguimiento de contactos y alianzas, medición de indicadores e informes.</div><div class="bar"></div></button>
 </div><div class="flow" id="flow" hidden></div>
@@ -1177,9 +1180,9 @@ td .dj{margin:0 4px 4px 0}
 <div class="rm-g">
 <div class="rm-ph c-orange">Antes · Premisión</div>
 <div class="rm-c"><div class="mk">Mes 1 · Julio</div><h4>Arranque y convocatoria</h4><ul><li>Lanzamiento del programa con Comfenalco.</li><li>Convocatoria y selección de las 20 empresas.</li><li>Encuentro de bienvenida y activación de la ruta digital.</li></ul><div class="hito"><b>Hito:</b> 20 empresas seleccionadas</div></div>
-<div class="rm-c"><div class="mk">Mes 2 · Agosto</div><h4>Diagnóstico y reto</h4><ul><li>Diagnóstico estratégico por empresa en Inngenios·Lab.</li><li>Definición del reto de innovación y del objetivo comercial.</li><li>Hoja de ruta individual.</li></ul><div class="hito"><b>Hito:</b> hoja de ruta por empresa</div></div>
-<div class="rm-c"><div class="mk">Mes 3 · Septiembre</div><h4>Preparación</h4><ul><li>Sesiones grupales de innovación aplicada y ciudades inteligentes.</li><li>Asesoría individual: oferta de valor y discurso comercial.</li><li>Empresas ancla comparten su experiencia.</li></ul><div class="hito"><b>Hito:</b> oferta y pitch listos</div></div>
-<div class="rm-c"><div class="mk">Mes 4 · Octubre</div><h4>Alistamiento del viaje</h4><ul><li>Agenda de citas y visitas por empresa.</li><li>Logística, documentos y sesión previa al viaje.</li><li>Entrega del kit de misión.</li></ul><div class="hito"><b>Hito:</b> agenda confirmada y viaje</div></div>
+<div class="rm-c"><div class="mk">Mes 2 · Agosto</div><h4>Diagnóstico y reto</h4><ul><li>Diagnóstico estratégico por empresa en Inngenios·Lab.</li><li>Definición del reto de innovación y del objetivo comercial.</li><li>Hoja de ruta individual.</li></ul><div class="rm-t"><span>Temáticas</span><ul><li>Objetivos SMART para la innovación y el desarrollo comercial</li><li>Jobs To Be Done</li></ul></div><div class="hito"><b>Hito:</b> hoja de ruta por empresa</div></div>
+<div class="rm-c"><div class="mk">Mes 3 · Septiembre</div><h4>Preparación</h4><ul><li>Sesiones grupales y asesorías individuales por empresa.</li><li>Oferta de valor y discurso comercial de cada empresa.</li><li>Empresas ancla comparten su experiencia.</li></ul><div class="rm-t"><span>Temáticas</span><ul><li>Lean Startup</li><li>Desarrollo de clientes (Steve Blank)</li><li>Propuesta de valor y pitch comercial</li></ul></div><div class="hito"><b>Hito:</b> oferta y pitch listos</div></div>
+<div class="rm-c"><div class="mk">Mes 4 · Octubre</div><h4>Alistamiento comercial y del viaje</h4><ul><li>Sesiones grupales y asesorías individuales de cierre.</li><li>Agenda de citas y visitas por empresa.</li><li>Logística, documentos y entrega del kit de misión.</li></ul><div class="rm-t"><span>Temáticas</span><ul><li>Negociación</li><li>Protección de la innovación</li><li>Mecanismos legales de las negociaciones comerciales</li></ul></div><div class="hito"><b>Hito:</b> agenda confirmada y viaje</div></div>
 <div class="rm-mis"><div><div class="mk">30 de octubre al 7 de noviembre</div><h4>La misión en Barcelona</h4></div><p>Una semana de inmersión: Smart City Expo World Congress, visitas a empresas y centros de innovación, entrenamientos con Manual Thinking y Protofy, relacionamiento y un cierre diario para convertir lo visto en decisiones.</p></div>
 <div class="rm-ph c-purple">Después · Posmisión</div>
 <div class="rm-c p rm-post"><div class="mk">Mes 5 · Noviembre</div><h4>Aterrizaje y plan de acción</h4><ul><li>Taller de regreso: de lo vivido a decisiones para cada empresa.</li><li>Plan de acción con proyectos priorizados.</li><li>Seguimiento a contactos, citas y alianzas de la misión.</li></ul><div class="hito"><b>Hito:</b> plan de acción por empresa</div></div>
@@ -1571,7 +1574,7 @@ td .dj{margin:0 4px 4px 0}
 <tr><th>Fase</th><th>Periodo</th><th>Actividades principales</th><th>Responsable</th></tr>
 <tr><td><b>Alistamiento</b></td><td>Junio</td><td>Plan operativo, cronograma y convocatoria a afiliados</td><td>Inngenios y Comfenalco</td></tr>
 <tr><td><b>1. Diagnóstico y selección</b></td><td>Julio a agosto</td><td>Selección de 20 empresas, diagnóstico inicial, reto y objetivo comercial</td><td>Inngenios</td></tr>
-<tr><td><b>2. Preparación</b></td><td>Septiembre a octubre</td><td>Sesiones grupales, asesoría individual, agenda de citas y alistamiento de viaje</td><td>Inngenios y coordinación local</td></tr>
+<tr><td><b>2. Preparación</b></td><td>Septiembre a octubre</td><td>Sesiones grupales y asesorías individuales (Lean Startup, desarrollo de clientes, propuesta de valor y pitch, negociación y protección de la innovación), agenda de citas y alistamiento de viaje</td><td>Inngenios y coordinación local</td></tr>
 <tr><td><b>3. Misión en Barcelona</b></td><td>30 de octubre al 7 de noviembre</td><td>Semana de inmersión</td><td>Inngenios y aliados</td></tr>
 <tr><td><b>4. Implementación y medición</b></td><td>Noviembre a diciembre</td><td>Planes de acción, seguimiento, diagnóstico de salida, socialización e informe final</td><td>Inngenios</td></tr>
 </table></div>
